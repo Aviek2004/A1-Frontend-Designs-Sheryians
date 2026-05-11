@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+
+.bg {
+  width: 98%;
+  margin: 1%;
+  height: 95%;
+  border-radius: 12px;
+  box-shadow: 0px 2px 10px grey;
+  overflow: hidden;
+
+  background: linear-gradient(
+    to right,
+    #fbd13d 0%,
+    #fbd13d 60%,
+    #fff698 60%,
+    #fff698 100%
+  );
+}
+
+.pokemon{
+    position: absolute;
+    top: 5%;
+    left: 3%;
+}
+.upheading{
+    letter-spacing: 7px;
+    position: absolute;
+    top: 28%;
+    left: 5%;
+}
+.pikachu{
+    position: absolute;
+    top: 30%;
+    left: 4.5%;
+    font-size: 87px;
+    font-family: 'Open Sans', sans-serif; 
+}
+.description{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    font-size: 15px;
+}
+.date{
+    position: absolute;
+    top: 68%;
+    left: 5%;
+}
+.ball{
+    position: relative;
+    top: 75%;
+    left: 2%;
+    opacity: 0.1;
+}
+.pika{
+    position: absolute;
+    top: 15%;
+    left: 47%;
+}
+.nav{
+    position: absolute;
+    left: 94%;
+    top: 5%;
+    font-size: 40px;
+}
+.dots {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.dot {
+  width: 13px;
+  height: 13px;
+  position: relative;
+  right: 25px;
+  border-radius: 50%;
+}
+
+.yellow {
+  background-color: #fbd13d;
+}
+
+.black {
+  background-color: black;
+}
